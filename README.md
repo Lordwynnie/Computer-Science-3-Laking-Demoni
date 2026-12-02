@@ -5,3 +5,5 @@ CS 3 Pair Repository
 # Git Best Practices 
 
 Watch this Wash this
+
+hello
