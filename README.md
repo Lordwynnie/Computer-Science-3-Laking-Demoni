@@ -2,3 +2,5 @@
 CS 3 Pair Repository
 
 # Git Best Practices
+
+# Helpful Learning Resources
